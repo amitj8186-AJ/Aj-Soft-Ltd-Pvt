@@ -1,0 +1,6 @@
+{
+  "name": "AJ Soft Solutions",
+  "description": "Official developer website for AJ Soft Solutions — Android apps, casual mobile games, privacy policy, and support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
